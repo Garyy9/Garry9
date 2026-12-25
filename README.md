@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Grayy9/Garry9"><img src="https://img.shields.io/badge/GitHub-Garry9-0b2033?style=for-the-badge&logo=github&logoColor=82e8ef" alt="GitHub Garry9" /></a>
+  <a href="https://github.com/Garyy9/Garry9"><img src="https://img.shields.io/badge/GitHub-Garry9-0b2033?style=for-the-badge&logo=github&logoColor=82e8ef" alt="GitHub Garry9" /></a>
   <img src="https://img.shields.io/badge/Focus-C%2B%2B%20Backend-0b2033?style=for-the-badge&logo=cplusplus&logoColor=82e8ef" alt="C++ 后端与基础架构" />
   <img src="https://img.shields.io/badge/Exploring-Go%20%26%20Game%20Engines-0b2033?style=for-the-badge&logo=go&logoColor=82e8ef" alt="Go 后端与游戏引擎" />
 </p>
@@ -16,15 +16,15 @@
 
 | 方向 | 技术重点 | 已完成的实践 |
 | --- | --- | --- |
-| **01 · 网络编程** | C++20 · Linux / epoll · TCP | [GameEdge](https://github.com/Grayy9/game-edge)：实现流式分帧、慢客户端背压和静态房间路由。 |
-| **02 · 存储系统** | WAL · SST · 批量写入 · 压实 | [CoreKV](https://github.com/Grayy9/corekv)：实现日志重放恢复、范围扫描与手动／自动压实。 |
+| **01 · 网络编程** | C++20 · Linux / epoll · TCP | [GameEdge](https://github.com/Garyy9/game-edge)：实现流式分帧、慢客户端背压和静态房间路由。 |
+| **02 · 存储系统** | WAL · SST · 批量写入 · 压实 | [CoreKV](https://github.com/Garyy9/corekv)：实现日志重放恢复、范围扫描与手动／自动压实。 |
 | **03 · 后端服务** | Go · HTTP API · 服务端结算 | [仙途](#project-xiantu)：实现挂机资源与离线收益结算、角色状态保存和玩家交易。 |
 | **04 · 游戏技术** | 游戏服务端 · 游戏引擎学习 | 以 GameEdge 和仙途实践连接路由与自动战斗。 |
 
 
 ## `> projects`
 
-### [GameEdge](https://github.com/Grayy9/game-edge) · 游戏服务长连接网关
+### [GameEdge](https://github.com/Garyy9/game-edge) · 游戏服务长连接网关
 
 `C++20` · `epoll / WSAPoll` · `TCP`
 
@@ -32,7 +32,7 @@
 
 配套压测脚本记录吞吐与 P50 / P99 往返延迟，用来观察不同负载下的行为。
 
-### [CoreKV](https://github.com/Grayy9/corekv) · 嵌入式 KV 存储引擎
+### [CoreKV](https://github.com/Garyy9/corekv) · 嵌入式 KV 存储引擎
 
 `C++20` · `WAL` · `SST` · `WriteBatch`
 
@@ -53,7 +53,7 @@
 <details>
   <summary>其他实践</summary>
 
-- [Pulse Monitor](https://github.com/Grayy9/pulse-monitor)：Python 网站可用性监控，包含定时检查、历史记录、报表与 Webhook 告警。
+- [Pulse Monitor](https://github.com/Garyy9/pulse-monitor)：Python 网站可用性监控，包含定时检查、历史记录、报表与 Webhook 告警。
 
 </details>
 
