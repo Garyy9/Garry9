@@ -1,16 +1,16 @@
 <p align="center">
-  <img src="assets/orbit-header.gif" alt="Garry9 · System Online" width="100%" />
+  <img src="assets/orbit-header.gif" alt="Garyy9 · System Online" width="100%" />
 </p>
 
 <p align="center">
-  <a href="https://github.com/Garyy9/Garry9"><img src="https://img.shields.io/badge/GitHub-Garry9-0b2033?style=for-the-badge&logo=github&logoColor=82e8ef" alt="GitHub Garry9" /></a>
+  <a href="https://github.com/Garyy9/Garry9"><img src="https://img.shields.io/badge/GitHub-Garry9-0b2033?style=for-the-badge&logo=github&logoColor=82e8ef" alt="GitHub Garyy9" /></a>
   <img src="https://img.shields.io/badge/Focus-C%2B%2B%20Backend-0b2033?style=for-the-badge&logo=cplusplus&logoColor=82e8ef" alt="C++ 后端与基础架构" />
   <img src="https://img.shields.io/badge/Exploring-Go%20%26%20Game%20Engines-0b2033?style=for-the-badge&logo=go&logoColor=82e8ef" alt="Go 后端与游戏引擎" />
 </p>
 
 ## `> whoami`
 
-你好，我是 **Garry9**，目前在学习 **C++ 高性能后端、存储引擎与基础架构**，同时实践 **Go 后端开发**，也对 **游戏引擎开发** 感兴趣。
+你好，我是 **Garyy9**，目前在学习 **C++ 高性能后端、存储引擎与基础架构**，同时实践 **Go 后端开发**，也对 **游戏引擎开发** 感兴趣。
 
 ## `> current_focus`
 

@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 250" role="img" aria-labelledby="title desc">
-  <title id="title">Garry9 · System Online</title>
-  <desc id="desc">Dark science fiction grid with a cyan orbital ring and the name Garry9.</desc>
+  <title id="title">Garyy9 · System Online</title>
+  <desc id="desc">Dark science fiction grid with a cyan orbital ring and the name Garyy9.</desc>
   <defs>
     <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#080e1b"/>
@@ -25,5 +25,5 @@
   <circle cx="874" cy="63" r="5" fill="#a3a6ff"/>
   <path d="M625 183H730M690 195H760" stroke="#65e9ee" stroke-width="2" opacity=".55"/>
   <text x="68" y="68" fill="#8ee7ed" font-family="Consolas,Menlo,monospace" font-size="20" letter-spacing="5">SYSTEM PROFILE // ONLINE</text>
-  <text x="65" y="157" fill="#f4fbff" font-family="Consolas,Menlo,monospace" font-size="70" font-weight="700" letter-spacing="3">GARRY9<tspan fill="#65e9ee">_</tspan></text>
+  <text x="65" y="157" fill="#f4fbff" font-family="Consolas,Menlo,monospace" font-size="70" font-weight="700" letter-spacing="3">GARYY9<tspan fill="#65e9ee">_</tspan></text>
 </svg>

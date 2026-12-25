@@ -17,7 +17,7 @@ d.line((700,125,920,125),fill=(35,72,89));d.line((810,16,810,234),fill=(35,72,89
 d.ellipse((722,37,898,213),outline=(76,162,188),width=2)
 d.ellipse((753,68,867,182),outline=(43,104,124),width=1)
 d.text((68,45),'SYSTEM PROFILE // ONLINE',font=small,fill=(142,231,237))
-d.text((65,91),'GARRY9',font=large,fill=(244,251,255))
+d.text((65,91),'GARYY9',font=large,fill=(244,251,255))
 d.line((625,183,730,183),fill=(65,142,165),width=2);d.line((690,195,760,195),fill=(65,142,165),width=2)
 frames=[]
 for i in range(48):
